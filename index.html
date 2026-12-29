@@ -62,6 +62,7 @@ body.info-page:before{content:"";position:fixed;inset:0;pointer-events:none;z-in
 .prob-row .track{flex:1;height:22px;border-radius:99px;background:rgba(255,255,255,.75);overflow:hidden;border:2px solid rgba(45,45,45,.08)}
 .prob-row .fill{height:100%;border-radius:99px}
 .prob-row b{width:54px;text-align:right;font-family:"Fredoka",sans-serif}
+.summary-box{background:#2D2D2D;color:#fff;border-radius:22px;padding:18px 22px;margin:20px 0 6px;font-size:18px;line-height:1.4;text-align:center;font-weight:700}
 .info-cta{display:block;text-decoration:none;text-align:center;background:#2D2D2D;color:#fff;font-family:"Fredoka","Nunito",sans-serif;font-size:24px;font-weight:600;border-radius:22px;padding:18px 22px;margin:22px 0 10px;box-shadow:0 5px 0 rgba(45,45,45,.25)}
 .info-cta span{display:block;font-family:"Nunito",sans-serif;font-size:14px;font-weight:700;color:#dedede;margin-top:2px}
 .info-links{text-align:center;margin:12px 0 4px;font-size:15px;font-weight:800}
@@ -94,7 +95,7 @@ body.info-page:before{content:"";position:fixed;inset:0;pointer-events:none;z-in
 
 <div class="info-hero">
   <h1>Cómo le fue al gym en 2026</h1>
-  <p>Del 11 de marzo al 28 de diciembre · en 5 cosas fáciles de ver</p>
+  <p>Del 11 de marzo al 28 de diciembre · en 10 cosas fáciles de ver</p>
   <svg class="squiggle" viewBox="0 0 220 14" fill="none" stroke="#E8655A" stroke-width="5" stroke-linecap="round"><path d="M4 8c18-8 30 6 48 0s30 6 48 0 30 6 48 0 30 6 48 0"/></svg>
 </div>
 
@@ -127,7 +128,7 @@ body.info-page:before{content:"";position:fixed;inset:0;pointer-events:none;z-in
   <div class="txt">
     <h2>¿A dónde se fue?</h2>
     <p class="bigline">Se pagó <b>$25.186,50</b></p>
-    <p>Entre instructores, equipo e impuestos.</p>
+    <p>= $25.186 entre comisiones, salarios e impuestos.</p>
     <div class="hundred-bar">
       <div style="width:10.4%;background:#7CB9D6"></div>
       <div style="width:45.5%;background:#9AA7B0"></div>
@@ -135,12 +136,12 @@ body.info-page:before{content:"";position:fixed;inset:0;pointer-events:none;z-in
       <div style="width:36.7%;background:#3E8E68"></div>
     </div>
     <div class="legend-mini">
-      <span><i style="background:#7CB9D6"></i>Instructores $4.122,50</span>
-      <span><i style="background:#9AA7B0"></i>Equipo $18.099,40</span>
+      <span><i style="background:#7CB9D6"></i>Comisiones $4.122,50</span>
+      <span><i style="background:#9AA7B0"></i>Salarios $18.099,40</span>
       <span><i style="background:#E08A70"></i>Impuestos (solo pesas) $2.964,60</span>
       <span><i style="background:#3E8E68"></i>Le queda al gym $14.618,10</span>
     </div>
-    <p class="tiny">Los instructores cobran comisión por inscripción; el equipo tiene pagos fijos de $433 por semana. Impuestos: 13% solo de los servicios con pesas.</p>
+    <p class="tiny">De cada $100 que entraron: $10 comisiones, $47 salarios, $7 impuestos y $35 le quedan al gym.</p>
   </div>
 </section>
 
@@ -156,33 +157,29 @@ body.info-page:before{content:"";position:fixed;inset:0;pointer-events:none;z-in
   <div class="txt">
     <h2>Le queda al gym</h2>
     <p class="bigline"><b>$14.618,10</b> netos en el bolsillo</p>
-    <p>Después de pagar instructores, equipo e impuestos.</p>
+    <p>Después de pagar comisiones, salarios e impuestos.</p>
     <div class="bubbles">
       <div class="bubble"><b>$1.518,56</b><span>al mes</span></div>
       <div class="bubble"><b>$349,24</b><span>a la semana</span></div>
       <div class="bubble"><b>$49,89</b><span>al día</span></div>
     </div>
-    <p class="tiny">Promedios del 11 de marzo al 28 de diciembre (293 días). Por día hábil: $69,94.</p>
+    <p class="tiny">Promedios del 11 de marzo al 28 de diciembre (293 días; 209 días hábiles = $69,94 por día hábil).</p>
   </div>
 </section>
 
 <section class="info-step step-lav">
   <div class="num">4</div>
   <div class="icon"><svg viewBox="0 0 110 110" fill="none" stroke="#2D2D2D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
-<rect x="28" y="52" width="54" height="10" rx="5" fill="#D5C6E0"/>
-<rect x="14" y="42" width="14" height="30" rx="5" fill="#D5C6E0"/>
-<rect x="82" y="42" width="14" height="30" rx="5" fill="#D5C6E0"/>
-<rect x="24" y="46" width="8" height="22" rx="3" fill="#fff"/>
-<rect x="78" y="46" width="8" height="22" rx="3" fill="#fff"/>
-<path d="M20 84l14-8 10 6 12-12" stroke-width="2.8"/>
-<path d="M56 70l7-1-1 7" stroke-width="2.6"/>
+<circle cx="55" cy="55" r="30" fill="#D5C6E0"/>
+<circle cx="55" cy="55" r="22" fill="#fff"/>
+<path d="M55 42v26M48 48h11a5 5 0 010 10h-8a5 5 0 000 10h11" stroke-width="3"/>
+<path d="M88 28l8 2-2 8" stroke-width="2.6"/>
 </svg></div>
   <div class="txt">
-    <h2>¿De dónde vino?</h2>
-    <p class="bigline">Pesas trae casi <b>4 de cada 10 pesos</b></p>
-    <p>Del dinero que queda después de comisiones de instructores:</p>
-    <div class="svc-row5"><div class="top"><span>Pesas</span><span>38,6%</span></div><div class="track"><div class="fill" style="width:38.6%;background:#7B5EA7"></div></div></div><div class="svc-row5"><div class="top"><span>Combinados <small>(con pesas)</small></span><span>25,3%</span></div><div class="track"><div class="fill" style="width:25.3%;background:#4A90A4"></div></div></div><div class="svc-row5"><div class="top"><span>Aeróbicos</span><span>14,8%</span></div><div class="track"><div class="fill" style="width:14.8%;background:#7CB9D6"></div></div></div><div class="svc-row5"><div class="top"><span>Spinning</span><span>13,9%</span></div><div class="track"><div class="fill" style="width:13.9%;background:#E08A70"></div></div></div><div class="svc-row5"><div class="top"><span>Todo Incluido <small>(programas)</small></span><span>7,1%</span></div><div class="track"><div class="fill" style="width:7.1%;background:#3E8E68"></div></div></div>
-    <p class="tiny">Combinados = aeróbicos o spinning con pesas.</p>
+    <h2>Comisiones</h2>
+    <p class="bigline">Se pagó <b>$4.122,50</b> en comisiones</p>
+    <p>Por las 2,209 inscripciones. En promedio, <b>$1,87</b> por cada una.</p>
+    <p class="small">Son 10% de cada $100 que entraron.</p>
   </div>
 </section>
 
@@ -196,13 +193,111 @@ body.info-page:before{content:"";position:fixed;inset:0;pointer-events:none;z-in
 <path d="M14 20c16-10 40-11 59-4M82 12l-9 4 6 7" stroke-width="2.6"/>
 </svg></div>
   <div class="txt">
-    <h2>Lo más importante</h2>
-    <p class="bigline"><b>6 de cada 10</b> ya habían venido antes</p>
-    <p>Las renovaciones sostienen el gym.</p>
-    <div class="months"><div class="m"><i style="height:8px"></i><span>Mar</span></div><div class="m"><i style="height:58px"></i><span>Abr</span></div><div class="m"><i style="height:66px"></i><span>May</span></div><div class="m"><i style="height:67px"></i><span>Jun</span></div><div class="m"><i style="height:68px"></i><span>Jul</span></div><div class="m"><i style="height:64px"></i><span>Ago</span></div><div class="m best"><i style="height:70px"></i><span>Sep</span></div><div class="m"><i style="height:60px"></i><span>Oct</span></div><div class="m"><i style="height:59px"></i><span>Nov</span></div><div class="m"><i style="height:37px"></i><span>Dic</span></div></div>
-    <p class="small">El mejor mes fue <b>septiembre</b> ($4.511,70). Octubre y noviembre bajaron a unos $3.840,00 y diciembre va en curso ($2.405,60 al 28).</p>
+    <h2>Salarios</h2>
+    <p class="bigline"><b>$18.099,40</b> de pagos fijos</p>
+    <p>Son <b>$433 por semana</b> (Naty, José, Ever, Miriam y Karen) = $86,60 por día hábil.</p>
+    <p class="small">Se pagaron <b>209 días hábiles</b> del 11 de marzo al 28 de diciembre.</p>
   </div>
 </section>
+
+<section class="info-step step-peach">
+  <div class="num">6</div>
+  <div class="icon"><svg viewBox="0 0 110 110" fill="none" stroke="#2D2D2D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26 18h58v74l-10-6-10 6-10-6-10 6-8-6V18z" fill="#FFD5C2"/>
+<path d="M38 34h34M38 46h34M38 58h20" stroke-width="2.8"/>
+<circle cx="72" cy="66" r="9" fill="#fff"/>
+<path d="M68 70l8-8M68 62l8 8" stroke-width="2.4"/>
+</svg></div>
+  <div class="txt">
+    <h2>Impuestos</h2>
+    <p class="bigline"><b>$2.964,60</b> de impuestos</p>
+    <p>Según la regla actual, se paga impuesto <b>solo por los servicios de pesas</b>: 13% de Pesas + Aeróbicos y pesas + Spinning y pesas.</p>
+    <p class="small">Son 7% de cada $100 que entraron.</p>
+  </div>
+</section>
+
+<section class="info-step step-blue">
+  <div class="num">7</div>
+  <div class="icon"><svg viewBox="0 0 110 110" fill="none" stroke="#2D2D2D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="28" y="52" width="54" height="10" rx="5" fill="#D5C6E0"/>
+<rect x="14" y="42" width="14" height="30" rx="5" fill="#D5C6E0"/>
+<rect x="82" y="42" width="14" height="30" rx="5" fill="#D5C6E0"/>
+<rect x="24" y="46" width="8" height="22" rx="3" fill="#fff"/>
+<rect x="78" y="46" width="8" height="22" rx="3" fill="#fff"/>
+<path d="M20 84l14-8 10 6 12-12" stroke-width="2.8"/>
+<path d="M56 70l7-1-1 7" stroke-width="2.6"/>
+</svg></div>
+  <div class="txt">
+    <h2>¿De dónde vino?</h2>
+    <p class="bigline">Pesas trae casi <b>4 de cada 10 dólares</b></p>
+    <p>Del dinero que queda después de comisiones:</p>
+    <div class="svc-row5"><div class="top"><span>Pesas</span><span>38,6%</span></div><div class="track"><div class="fill" style="width:38.6%;background:#7B5EA7"></div></div></div><div class="svc-row5"><div class="top"><span>Combinados <small>(con pesas)</small></span><span>25,3%</span></div><div class="track"><div class="fill" style="width:25.3%;background:#4A90A4"></div></div></div><div class="svc-row5"><div class="top"><span>Aeróbicos</span><span>14,8%</span></div><div class="track"><div class="fill" style="width:14.8%;background:#7CB9D6"></div></div></div><div class="svc-row5"><div class="top"><span>Spinning</span><span>13,9%</span></div><div class="track"><div class="fill" style="width:13.9%;background:#E08A70"></div></div></div><div class="svc-row5"><div class="top"><span>Todo Incluido <small>(programas)</small></span><span>7,1%</span></div><div class="track"><div class="fill" style="width:7.1%;background:#3E8E68"></div></div></div>
+    <p class="tiny">Combinados = aeróbicos o spinning con pesas.</p>
+  </div>
+</section>
+
+<section class="info-step step-lav">
+  <div class="num">8</div>
+  <div class="icon"><svg viewBox="0 0 110 110" fill="none" stroke="#2D2D2D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M18 26h34l38 38-26 26-38-38V26z" fill="#B5E5CF"/>
+<circle cx="34" cy="40" r="6" fill="#fff"/>
+<path d="M52 56l18 18M48 62l18-18" stroke-width="2.6"/>
+</svg></div>
+  <div class="txt">
+    <h2>¿Qué servicio deja más por inscripción?</h2>
+    <p class="bigline">Los programas y combinados dejan más</p>
+    <p>Esto es lo que dejó en promedio cada servicio, por persona:</p>
+    <div class="svc-row5"><div class="top"><span>Todo Incluido</span><span>$24,19</span></div><div class="track"><div class="fill" style="width:100.0%;background:#3E8E68"></div></div></div><div class="svc-row5"><div class="top"><span>Spinning y pesas</span><span>$23,32</span></div><div class="track"><div class="fill" style="width:96.4%;background:#4A90A4"></div></div></div><div class="svc-row5"><div class="top"><span>Aerobicos y pesas</span><span>$18,06</span></div><div class="track"><div class="fill" style="width:74.7%;background:#7B5EA7"></div></div></div><div class="svc-row5"><div class="top"><span>Spinning</span><span>$15,23</span></div><div class="track"><div class="fill" style="width:63.0%;background:#E08A70"></div></div></div><div class="svc-row5"><div class="top"><span>Pesas</span><span>$14,76</span></div><div class="track"><div class="fill" style="width:61.0%;background:#7CB9D6"></div></div></div><div class="svc-row5"><div class="top"><span>Aerobicos</span><span>$13,87</span></div><div class="track"><div class="fill" style="width:57.3%;background:#9AA7B0"></div></div></div>
+    <p class="tiny">Todo Incluido es el que más deja ($24,19); Aeróbicos, el que menos ($13,87).</p>
+  </div>
+</section>
+
+<section class="info-step step-mint">
+  <div class="num">9</div>
+  <div class="icon"><svg viewBox="0 0 110 110" fill="none" stroke="#2D2D2D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M22 42a34 34 0 0158-12l8 8" stroke-width="3.2"/>
+<path d="M88 20v18H70" stroke-width="3.2"/>
+<path d="M88 68a34 34 0 01-58 12l-8-8" stroke-width="3.2"/>
+<path d="M22 90V72h18" stroke-width="3.2"/>
+<circle cx="55" cy="55" r="8" fill="#FFD5C2"/>
+</svg></div>
+  <div class="txt">
+    <h2>¿Vienen nuevos o vuelven?</h2>
+    <p class="bigline"><b>6 de cada 10</b> ya habían venido antes</p>
+    <div class="hundred-bar" style="height:30px">
+      <div style="width:63.2%;background:#3E8E68"></div>
+      <div style="width:36.8%;background:#7CB9D6"></div>
+    </div>
+    <div class="legend-mini">
+      <span><i style="background:#3E8E68"></i>Renovaciones 1,397 (63,2%)</span>
+      <span><i style="background:#7CB9D6"></i>Nuevas 812 (36,8%)</span>
+    </div>
+    <p class="tiny">Las renovaciones sostienen el gym.</p>
+  </div>
+</section>
+
+<section class="info-step step-sand">
+  <div class="num">10</div>
+  <div class="icon"><svg viewBox="0 0 110 110" fill="none" stroke="#2D2D2D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="16" y="24" width="76" height="66" rx="10" fill="#DCEFF7"/>
+<path d="M16 42h76" stroke-width="3"/>
+<path d="M34 16v16M74 16v16" stroke-width="3.6"/>
+<circle cx="36" cy="58" r="5" fill="#A8D8EA"/>
+<circle cx="54" cy="58" r="5" fill="#FFD5C2"/>
+<circle cx="72" cy="58" r="5" fill="#B5E5CF"/>
+<circle cx="36" cy="74" r="5" fill="#D5C6E0"/>
+<circle cx="54" cy="74" r="5" fill="#FFE1A6"/>
+</svg></div>
+  <div class="txt">
+    <h2>¿Cuándo entró más dinero?</h2>
+    <p class="bigline">El mejor mes fue <b>septiembre</b></p>
+    <p>Con $4.511,70 netos. Octubre y noviembre bajaron a unos $3.840,00 y diciembre va en curso ($2.405,60 al 28).</p>
+    <div class="months"><div class="m"><i style="height:8px"></i><span>Mar</span></div><div class="m"><i style="height:58px"></i><span>Abr</span></div><div class="m"><i style="height:66px"></i><span>May</span></div><div class="m"><i style="height:67px"></i><span>Jun</span></div><div class="m"><i style="height:68px"></i><span>Jul</span></div><div class="m"><i style="height:64px"></i><span>Ago</span></div><div class="m best"><i style="height:70px"></i><span>Sep</span></div><div class="m"><i style="height:60px"></i><span>Oct</span></div><div class="m"><i style="height:59px"></i><span>Nov</span></div><div class="m"><i style="height:37px"></i><span>Dic</span></div></div>
+    <p class="tiny">Gráfico: lo que quedó después de comisiones, mes a mes.</p>
+  </div>
+</section>
+
+<div class="summary-box"><b>En una frase:</b> entraron $39.804,60; se fue el 63% en comisiones, salarios e impuestos; al gym le quedaron <b>$14.618,10</b>. Y 6 de cada 10 clientes ya habían venido antes.</div>
 
 <a class="info-cta" href="pronostico-2027.html">Ver la meta para 2027 →<span>cuánto queremos ganar y cómo</span></a>
 <div class="info-links"><a href="detalle.html">Ver todos los números</a></div>
