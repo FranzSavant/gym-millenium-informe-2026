@@ -105,36 +105,34 @@ tr.total td{font-weight:800;border-top:2px solid #cbd5e1;background:#f8fafc}
 .tv-head span{font-size:13px;color:#667080}
 .tv-readout{font-size:12px;color:#1d2733;background:#f6f3ec;border:1px solid #e8e1d5;border-radius:999px;padding:4px 9px;white-space:nowrap;font-weight:600}
 .tv-controls{display:flex;gap:6px;margin:8px 0 4px;flex-wrap:wrap}
-.tv-controls button,.tv-mode button{border:1px solid #d9d3c6;background:#fff;color:#1d2733;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:700;cursor:pointer;line-height:1.2}
-.tv-controls button.active,.tv-mode button.active{background:#1d2733;color:#fff;border-color:#1d2733}
+.tv-controls button{border:1px solid #d9d3c6;background:#fff;color:#1d2733;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:700;cursor:pointer;line-height:1.2}
+.tv-controls button.active{background:#1d2733;color:#fff;border-color:#1d2733}
 .tv-chart{width:100%;height:33vh;min-height:230px;touch-action:pan-y}
 .tv-total{margin-bottom:18px}
-.tv-mode{display:flex;align-items:center;gap:8px;margin:0 0 10px;font-size:13px;color:#667080;font-weight:700}
+.tv-legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:#667080;margin-top:4px}
+.tv-legend i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px}
 .tv-hint{font-size:13px;color:#667080;margin:0 0 10px}
 @media(max-width:680px){.tv-grid{grid-template-columns:1fr}.tv-chart{height:33vh;min-height:210px}.wrap{padding-left:12px;padding-right:12px}.card{padding:16px 14px}.tv-head h2{font-size:20px}}
 </style>
-<div class="tv-mode">Ver: <button type="button" data-mode="acc" class="active">Acumulado</button><button type="button" data-mode="mes">Por mes</button></div><p class="tv-hint">Por defecto muestra la suma acumulada de mayo a diciembre · arrastrá o pellizcá para mover y hacer zoom · tocá la línea para ver el mes y el valor.</p><div class="card tv-card"><div class="tv-top"><div class="tv-head"><h2>Total del gym · acumulado</h2><span>Todos los servicios juntos</span></div><span class="tv-readout" id="tv-readout-total">Tocá o pasá el dedo</span></div><div class="tv-controls" data-target="total"><button type="button" data-range="3">3M</button><button type="button" data-range="6">6M</button><button type="button" data-range="all" class="active">Todo</button></div><div class="tv-chart" id="tv-chart-total"></div></div><div class="tv-grid"><div class="card tv-card"><div class="tv-top"><div class="tv-head"><h3>Pesas</h3><span>Total 826 · dic 74</span></div><span class="tv-readout" id="tv-readout-0">Tocá o pasá el dedo</span></div><div class="tv-controls" data-target="0"><button type="button" data-range="3">3M</button><button type="button" data-range="6">6M</button><button type="button" data-range="all" class="active">Todo</button></div><div class="tv-chart" id="tv-chart-0"></div></div><div class="card tv-card"><div class="tv-top"><div class="tv-head"><h3>Aerobicos</h3><span>Total 335 · dic 24</span></div><span class="tv-readout" id="tv-readout-1">Tocá o pasá el dedo</span></div><div class="tv-controls" data-target="1"><button type="button" data-range="3">3M</button><button type="button" data-range="6">6M</button><button type="button" data-range="all" class="active">Todo</button></div><div class="tv-chart" id="tv-chart-1"></div></div><div class="card tv-card"><div class="tv-top"><div class="tv-head"><h3>Spinning</h3><span>Total 300 · dic 25</span></div><span class="tv-readout" id="tv-readout-2">Tocá o pasá el dedo</span></div><div class="tv-controls" data-target="2"><button type="button" data-range="3">3M</button><button type="button" data-range="6">6M</button><button type="button" data-range="all" class="active">Todo</button></div><div class="tv-chart" id="tv-chart-2"></div></div><div class="card tv-card"><div class="tv-top"><div class="tv-head"><h3>Aerobicos y pesas</h3><span>Total 239 · dic 17</span></div><span class="tv-readout" id="tv-readout-3">Tocá o pasá el dedo</span></div><div class="tv-controls" data-target="3"><button type="button" data-range="3">3M</button><button type="button" data-range="6">6M</button><button type="button" data-range="all" class="active">Todo</button></div><div class="tv-chart" id="tv-chart-3"></div></div><div class="card tv-card"><div class="tv-top"><div class="tv-head"><h3>Spinning y pesas</h3><span>Total 161 · dic 10</span></div><span class="tv-readout" id="tv-readout-4">Tocá o pasá el dedo</span></div><div class="tv-controls" data-target="4"><button type="button" data-range="3">3M</button><button type="button" data-range="6">6M</button><button type="button" data-range="all" class="active">Todo</button></div><div class="tv-chart" id="tv-chart-4"></div></div><div class="card tv-card"><div class="tv-top"><div class="tv-head"><h3>Todo Incluido</h3><span>Total 100 · dic 9</span></div><span class="tv-readout" id="tv-readout-5">Tocá o pasá el dedo</span></div><div class="tv-controls" data-target="5"><button type="button" data-range="3">3M</button><button type="button" data-range="6">6M</button><button type="button" data-range="all" class="active">Todo</button></div><div class="tv-chart" id="tv-chart-5"></div></div></div><script src="lightweight-charts.standalone.production.js"></script><script>
+<p class="tv-hint">Serie semanal desde el 22 de junio al 28 de diciembre (detalle diario disponible). Las barras muestran los picos y valles de cada semana; la línea muestra la suma acumulada, siempre ascendente. Arrastrá o pellizcá para zoom; tocá la línea para ver la semana y el acumulado.</p><div class="card tv-card"><div class="tv-top"><div class="tv-head"><h2>Total del gym</h2><span>Barras: inscripciones por semana · Línea: acumulado</span></div><span class="tv-readout" id="tv-readout-total">Tocá o pasá el dedo</span></div><div class="tv-controls" data-target="total"><button type="button" data-range="4">1M</button><button type="button" data-range="13">3M</button><button type="button" data-range="all" class="active">Todo</button></div><div class="tv-chart" id="tv-chart-total"></div></div><div class="tv-grid"><div class="card tv-card"><div class="tv-top"><div class="tv-head"><h3>Pesas</h3><span>Acumulado 655 · última semana 4</span></div><span class="tv-readout" id="tv-readout-0">Tocá o pasá el dedo</span></div><div class="tv-controls" data-target="0"><button type="button" data-range="4">1M</button><button type="button" data-range="13">3M</button><button type="button" data-range="all" class="active">Todo</button></div><div class="tv-chart" id="tv-chart-0"></div></div><div class="card tv-card"><div class="tv-top"><div class="tv-head"><h3>Aerobicos</h3><span>Acumulado 259 · última semana 1</span></div><span class="tv-readout" id="tv-readout-1">Tocá o pasá el dedo</span></div><div class="tv-controls" data-target="1"><button type="button" data-range="4">1M</button><button type="button" data-range="13">3M</button><button type="button" data-range="all" class="active">Todo</button></div><div class="tv-chart" id="tv-chart-1"></div></div><div class="card tv-card"><div class="tv-top"><div class="tv-head"><h3>Spinning</h3><span>Acumulado 232 · última semana 2</span></div><span class="tv-readout" id="tv-readout-2">Tocá o pasá el dedo</span></div><div class="tv-controls" data-target="2"><button type="button" data-range="4">1M</button><button type="button" data-range="13">3M</button><button type="button" data-range="all" class="active">Todo</button></div><div class="tv-chart" id="tv-chart-2"></div></div><div class="card tv-card"><div class="tv-top"><div class="tv-head"><h3>Aerobicos y pesas</h3><span>Acumulado 175 · última semana 1</span></div><span class="tv-readout" id="tv-readout-3">Tocá o pasá el dedo</span></div><div class="tv-controls" data-target="3"><button type="button" data-range="4">1M</button><button type="button" data-range="13">3M</button><button type="button" data-range="all" class="active">Todo</button></div><div class="tv-chart" id="tv-chart-3"></div></div><div class="card tv-card"><div class="tv-top"><div class="tv-head"><h3>Spinning y pesas</h3><span>Acumulado 115 · última semana 2</span></div><span class="tv-readout" id="tv-readout-4">Tocá o pasá el dedo</span></div><div class="tv-controls" data-target="4"><button type="button" data-range="4">1M</button><button type="button" data-range="13">3M</button><button type="button" data-range="all" class="active">Todo</button></div><div class="tv-chart" id="tv-chart-4"></div></div><div class="card tv-card"><div class="tv-top"><div class="tv-head"><h3>Todo Incluido</h3><span>Acumulado 88 · última semana 0</span></div><span class="tv-readout" id="tv-readout-5">Tocá o pasá el dedo</span></div><div class="tv-controls" data-target="5"><button type="button" data-range="4">1M</button><button type="button" data-range="13">3M</button><button type="button" data-range="all" class="active">Todo</button></div><div class="tv-chart" id="tv-chart-5"></div></div></div><script src="lightweight-charts.standalone.production.js"></script><script>
 (function(){
-  var SVC = [{"nombre": "Pesas", "color": "#7B5EA7", "valores": [96, 114, 117, 102, 111, 106, 106, 74], "total": 826, "ultimo": 74}, {"nombre": "Aerobicos", "color": "#4A90A4", "valores": [44, 43, 49, 48, 52, 44, 31, 24], "total": 335, "ultimo": 24}, {"nombre": "Spinning", "color": "#E08A70", "valores": [44, 36, 29, 48, 47, 37, 34, 25], "total": 300, "ultimo": 25}, {"nombre": "Aerobicos y pesas", "color": "#7CB9D6", "valores": [40, 34, 38, 36, 31, 19, 24, 17], "total": 239, "ultimo": 17}, {"nombre": "Spinning y pesas", "color": "#3E8E68", "valores": [29, 26, 24, 18, 21, 16, 17, 10], "total": 161, "ultimo": 10}, {"nombre": "Todo Incluido", "color": "#B54B32", "valores": [11, 7, 9, 12, 12, 15, 25, 9], "total": 100, "ultimo": 9}];
-  var MONTHS = [1777593600, 1780272000, 1782864000, 1785542400, 1788220800, 1790812800, 1793491200, 1796083200];
-  var TOTAL = [264, 260, 266, 264, 274, 237, 237, 159];
-  var MODE = 'acc';
+  var SVC = [{"nombre": "Pesas", "color": "#7B5EA7", "valores": [19, 38, 17, 31, 24, 27, 17, 21, 27, 22, 30, 21, 22, 26, 40, 32, 15, 27, 19, 33, 21, 23, 15, 35, 20, 21, 8, 4], "total": 655, "ultimo": 4}, {"nombre": "Aerobicos", "color": "#4A90A4", "valores": [9, 7, 10, 13, 11, 10, 10, 12, 12, 12, 11, 17, 10, 5, 13, 17, 12, 3, 10, 12, 10, 7, 1, 3, 9, 11, 1, 1], "total": 259, "ultimo": 1}, {"nombre": "Spinning", "color": "#E08A70", "valores": [9, 4, 8, 6, 8, 6, 22, 7, 10, 7, 9, 10, 9, 14, 7, 13, 7, 11, 6, 8, 9, 10, 4, 7, 3, 13, 3, 2], "total": 232, "ultimo": 2}, {"nombre": "Aerobicos y pesas", "color": "#7CB9D6", "valores": [8, 7, 7, 14, 3, 9, 5, 13, 7, 8, 8, 7, 11, 4, 5, 5, 9, 2, 2, 8, 6, 8, 0, 4, 7, 7, 0, 1], "total": 175, "ultimo": 1}, {"nombre": "Spinning y pesas", "color": "#3E8E68", "valores": [5, 6, 9, 6, 5, 2, 5, 6, 3, 4, 3, 8, 4, 3, 4, 3, 4, 3, 5, 4, 2, 3, 5, 4, 4, 3, 0, 2], "total": 115, "ultimo": 2}, {"nombre": "Todo Incluido", "color": "#B54B32", "valores": [2, 4, 1, 1, 3, 4, 6, 1, 0, 4, 5, 4, 1, 1, 2, 6, 4, 3, 2, 5, 11, 6, 3, 3, 1, 3, 2, 0], "total": 88, "ultimo": 0}];
+  var WEEKS = [1782086400, 1782691200, 1783296000, 1783900800, 1784505600, 1785110400, 1785715200, 1786320000, 1786924800, 1787529600, 1788134400, 1788739200, 1789344000, 1789948800, 1790553600, 1791158400, 1791763200, 1792368000, 1792972800, 1793577600, 1794182400, 1794787200, 1795392000, 1795996800, 1796601600, 1797206400, 1797811200, 1798416000];
+  var TOTAL = [52, 66, 52, 71, 54, 58, 65, 60, 59, 57, 66, 67, 57, 53, 71, 76, 51, 49, 44, 70, 59, 57, 28, 56, 44, 58, 14, 10];
   var CHARTS = [];
   function cum(arr){ var s=0; return arr.map(function(v){ s+=v; return s; }); }
-  function valsOf(arr){ return MODE==='acc' ? cum(arr) : arr.slice(); }
-  function suf(){ return MODE==='acc' ? ' acumulado' : ''; }
-  function labelMode(){ return MODE==='acc' ? 'Acumulado' : 'Por mes'; }
-  function fmtMes(ts){
+  function fmtSemana(ts){
     var d = new Date(ts * 1000);
-    return d.toLocaleDateString('es-SV', {month:'long', year:'numeric'});
+    return 'sem. ' + d.toLocaleDateString('es-SV', {day:'2-digit', month:'short', year:'numeric'});
   }
   function base(el){
     return {
       width: el.clientWidth || 600, height: el.clientHeight || 240,
       layout: {background:{type:'solid', color:'#ffffff'}, textColor:'#667080', fontSize:12, fontFamily:'Segoe UI, system-ui, sans-serif'},
       grid: {vertLines:{color:'#f0ece2'}, horzLines:{color:'#e8e1d5'}},
-      rightPriceScale: {borderVisible:false, scaleMargins:{top:0.15, bottom:0.12}},
-      timeScale: {borderVisible:false, timeVisible:false, secondsVisible:false, rightOffset:0.5, minBarSpacing:4},
+      leftPriceScale: {visible:false, scaleMargins:{top:0.68, bottom:0.02}},
+      rightPriceScale: {borderVisible:false, scaleMargins:{top:0.12, bottom:0.14}},
+      timeScale: {borderVisible:false, timeVisible:false, secondsVisible:false, rightOffset:0.5, minBarSpacing:3},
       crosshair: {mode:0, vertLine:{visible:true, labelVisible:true, color:'#9aa3ad', width:1, style:3}, horzLine:{visible:true, labelVisible:true, color:'#9aa3ad', width:1, style:3}},
       handleScroll: {mouseWheel:true, pressedMouseMove:true, horzTouchDrag:true, vertTouchDrag:false},
       handleScale: {axisPressedMouseMove:{time:true, price:false}, mouseWheel:true, pinch:true},
@@ -168,39 +166,28 @@ tr.total td{font-weight:800;border-top:2px solid #cbd5e1;background:#f8fafc}
     if(window.ResizeObserver){ new ResizeObserver(fit).observe(el); }
     window.addEventListener('resize', fit);
   }
-  function makeArea(id, readoutId, monthly, color, key, name){
+  function makeChart(id, readoutId, weekly, color, key, name){
     var el=document.getElementById(id); if(!el) return;
     var readout=document.getElementById(readoutId);
     var chart=LightweightCharts.createChart(el, base(el));
-    var s=chart.addAreaSeries({lineColor:color, topColor:rgba(color,.28), bottomColor:rgba(color,.02), lineWidth:3, priceLineVisible:false, lastValueVisible:true, crosshairMarkerVisible:true, crosshairMarkerRadius:5, crosshairMarkerBorderColor:'#fff', crosshairMarkerBorderWidth:2});
-    s.setData(valsOf(monthly).map(function(v,j){ return {time:MONTHS[j], value:v}; }));
+    var bars=chart.addHistogramSeries({priceScaleId:'left', priceFormat:{type:'volume'}, priceLineVisible:false, lastValueVisible:false, base:0});
+    bars.setData(weekly.map(function(v,j){ return {time:WEEKS[j], value:v, color:rgba(color,.34)}; }));
+    var line=chart.addAreaSeries({priceScaleId:'right', lineColor:color, topColor:rgba(color,.16), bottomColor:rgba(color,.01), lineWidth:2.6, priceLineVisible:false, lastValueVisible:true, crosshairMarkerVisible:true, crosshairMarkerRadius:4, crosshairMarkerBorderColor:'#fff', crosshairMarkerBorderWidth:2});
+    line.setData(cum(weekly).map(function(v,j){ return {time:WEEKS[j], value:v}; }));
     chart.timeScale().fitContent();
     attachResize(chart, el);
-    bindControls(chart, monthly.length, key);
+    bindControls(chart, weekly.length, key);
     chart.subscribeCrosshairMove(function(param){
       if(!readout) return;
-      if(!param || param.time===undefined || !param.seriesData || !param.seriesData.get(s)){ readout.textContent='Tocá o pasá el dedo'; return; }
-      var d=param.seriesData.get(s);
-      readout.textContent=fmtMes(param.time)+' · '+name+' '+Math.round(d.value)+suf();
+      if(!param || param.time===undefined || !param.seriesData){ readout.textContent='Tocá o pasá el dedo'; return; }
+      var db=param.seriesData.get(bars), dl=param.seriesData.get(line);
+      if(!db || !dl){ readout.textContent='Tocá o pasá el dedo'; return; }
+      readout.textContent=fmtSemana(param.time)+' · semana '+Math.round(db.value)+' · acum. '+Math.round(dl.value);
     });
-    CHARTS.push({s:s, monthly:monthly, readout:readout, name:name});
+    CHARTS.push({chart:chart, bars:bars, line:line, weekly:weekly, count:weekly.length});
   }
-  SVC.forEach(function(item, i){ makeArea('tv-chart-'+i, 'tv-readout-'+i, item.valores, item.color, String(i), item.nombre); });
-  makeArea('tv-chart-total', 'tv-readout-total', TOTAL, '#7B5EA7', 'total', 'total');
-  document.querySelectorAll('.tv-mode button').forEach(function(btn){
-    btn.addEventListener('click', function(){
-      MODE=btn.getAttribute('data-mode');
-      document.querySelectorAll('.tv-mode button').forEach(function(b){ b.classList.remove('active'); });
-      btn.classList.add('active');
-      CHARTS.forEach(function(c){
-        c.s.setData(valsOf(c.monthly).map(function(v,j){ return {time:MONTHS[j], value:v}; }));
-        if(c.readout) c.readout.textContent='Tocá o pasá el dedo';
-      });
-      document.querySelectorAll('.tv-card .tv-chart').forEach(function(el){
-        var chart = LightweightCharts && el ? null : null;
-      });
-    });
-  });
+  SVC.forEach(function(item, i){ makeChart('tv-chart-'+i, 'tv-readout-'+i, item.valores, item.color, String(i), item.nombre); });
+  makeChart('tv-chart-total', 'tv-readout-total', TOTAL, '#7B5EA7', 'total', 'total');
 })();
 </script>
 <div class="card"><h2>Servicios 2026 - anual</h2>

@@ -1,0 +1,322 @@
+{
+  "inicio": "2026-06-22",
+  "fin": "2026-12-28",
+  "servicios": [
+    "Pesas",
+    "Aerobicos",
+    "Spinning",
+    "Aerobicos y pesas",
+    "Spinning y pesas",
+    "Todo Incluido"
+  ],
+  "semanas": [
+    {
+      "fecha": "2026-06-22",
+      "datos": {
+        "Pesas": 19,
+        "Aerobicos": 9,
+        "Spinning": 9,
+        "Aerobicos y pesas": 8,
+        "Spinning y pesas": 5,
+        "Todo Incluido": 2
+      }
+    },
+    {
+      "fecha": "2026-06-29",
+      "datos": {
+        "Pesas": 38,
+        "Aerobicos": 7,
+        "Spinning": 4,
+        "Aerobicos y pesas": 7,
+        "Spinning y pesas": 6,
+        "Todo Incluido": 4
+      }
+    },
+    {
+      "fecha": "2026-07-06",
+      "datos": {
+        "Pesas": 17,
+        "Aerobicos": 10,
+        "Spinning": 8,
+        "Aerobicos y pesas": 7,
+        "Spinning y pesas": 9,
+        "Todo Incluido": 1
+      }
+    },
+    {
+      "fecha": "2026-07-13",
+      "datos": {
+        "Pesas": 31,
+        "Aerobicos": 13,
+        "Spinning": 6,
+        "Aerobicos y pesas": 14,
+        "Spinning y pesas": 6,
+        "Todo Incluido": 1
+      }
+    },
+    {
+      "fecha": "2026-07-20",
+      "datos": {
+        "Pesas": 24,
+        "Aerobicos": 11,
+        "Spinning": 8,
+        "Aerobicos y pesas": 3,
+        "Spinning y pesas": 5,
+        "Todo Incluido": 3
+      }
+    },
+    {
+      "fecha": "2026-07-27",
+      "datos": {
+        "Pesas": 27,
+        "Aerobicos": 10,
+        "Spinning": 6,
+        "Aerobicos y pesas": 9,
+        "Spinning y pesas": 2,
+        "Todo Incluido": 4
+      }
+    },
+    {
+      "fecha": "2026-08-03",
+      "datos": {
+        "Pesas": 17,
+        "Aerobicos": 10,
+        "Spinning": 22,
+        "Aerobicos y pesas": 5,
+        "Spinning y pesas": 5,
+        "Todo Incluido": 6
+      }
+    },
+    {
+      "fecha": "2026-08-10",
+      "datos": {
+        "Pesas": 21,
+        "Aerobicos": 12,
+        "Spinning": 7,
+        "Aerobicos y pesas": 13,
+        "Spinning y pesas": 6,
+        "Todo Incluido": 1
+      }
+    },
+    {
+      "fecha": "2026-08-17",
+      "datos": {
+        "Pesas": 27,
+        "Aerobicos": 12,
+        "Spinning": 10,
+        "Aerobicos y pesas": 7,
+        "Spinning y pesas": 3,
+        "Todo Incluido": 0
+      }
+    },
+    {
+      "fecha": "2026-08-24",
+      "datos": {
+        "Pesas": 22,
+        "Aerobicos": 12,
+        "Spinning": 7,
+        "Aerobicos y pesas": 8,
+        "Spinning y pesas": 4,
+        "Todo Incluido": 4
+      }
+    },
+    {
+      "fecha": "2026-08-31",
+      "datos": {
+        "Pesas": 30,
+        "Aerobicos": 11,
+        "Spinning": 9,
+        "Aerobicos y pesas": 8,
+        "Spinning y pesas": 3,
+        "Todo Incluido": 5
+      }
+    },
+    {
+      "fecha": "2026-09-07",
+      "datos": {
+        "Pesas": 21,
+        "Aerobicos": 17,
+        "Spinning": 10,
+        "Aerobicos y pesas": 7,
+        "Spinning y pesas": 8,
+        "Todo Incluido": 4
+      }
+    },
+    {
+      "fecha": "2026-09-14",
+      "datos": {
+        "Pesas": 22,
+        "Aerobicos": 10,
+        "Spinning": 9,
+        "Aerobicos y pesas": 11,
+        "Spinning y pesas": 4,
+        "Todo Incluido": 1
+      }
+    },
+    {
+      "fecha": "2026-09-21",
+      "datos": {
+        "Pesas": 26,
+        "Aerobicos": 5,
+        "Spinning": 14,
+        "Aerobicos y pesas": 4,
+        "Spinning y pesas": 3,
+        "Todo Incluido": 1
+      }
+    },
+    {
+      "fecha": "2026-09-28",
+      "datos": {
+        "Pesas": 40,
+        "Aerobicos": 13,
+        "Spinning": 7,
+        "Aerobicos y pesas": 5,
+        "Spinning y pesas": 4,
+        "Todo Incluido": 2
+      }
+    },
+    {
+      "fecha": "2026-10-05",
+      "datos": {
+        "Pesas": 32,
+        "Aerobicos": 17,
+        "Spinning": 13,
+        "Aerobicos y pesas": 5,
+        "Spinning y pesas": 3,
+        "Todo Incluido": 6
+      }
+    },
+    {
+      "fecha": "2026-10-12",
+      "datos": {
+        "Pesas": 15,
+        "Aerobicos": 12,
+        "Spinning": 7,
+        "Aerobicos y pesas": 9,
+        "Spinning y pesas": 4,
+        "Todo Incluido": 4
+      }
+    },
+    {
+      "fecha": "2026-10-19",
+      "datos": {
+        "Pesas": 27,
+        "Aerobicos": 3,
+        "Spinning": 11,
+        "Aerobicos y pesas": 2,
+        "Spinning y pesas": 3,
+        "Todo Incluido": 3
+      }
+    },
+    {
+      "fecha": "2026-10-26",
+      "datos": {
+        "Pesas": 19,
+        "Aerobicos": 10,
+        "Spinning": 6,
+        "Aerobicos y pesas": 2,
+        "Spinning y pesas": 5,
+        "Todo Incluido": 2
+      }
+    },
+    {
+      "fecha": "2026-11-02",
+      "datos": {
+        "Pesas": 33,
+        "Aerobicos": 12,
+        "Spinning": 8,
+        "Aerobicos y pesas": 8,
+        "Spinning y pesas": 4,
+        "Todo Incluido": 5
+      }
+    },
+    {
+      "fecha": "2026-11-09",
+      "datos": {
+        "Pesas": 21,
+        "Aerobicos": 10,
+        "Spinning": 9,
+        "Aerobicos y pesas": 6,
+        "Spinning y pesas": 2,
+        "Todo Incluido": 11
+      }
+    },
+    {
+      "fecha": "2026-11-16",
+      "datos": {
+        "Pesas": 23,
+        "Aerobicos": 7,
+        "Spinning": 10,
+        "Aerobicos y pesas": 8,
+        "Spinning y pesas": 3,
+        "Todo Incluido": 6
+      }
+    },
+    {
+      "fecha": "2026-11-23",
+      "datos": {
+        "Pesas": 15,
+        "Aerobicos": 1,
+        "Spinning": 4,
+        "Aerobicos y pesas": 0,
+        "Spinning y pesas": 5,
+        "Todo Incluido": 3
+      }
+    },
+    {
+      "fecha": "2026-11-30",
+      "datos": {
+        "Pesas": 35,
+        "Aerobicos": 3,
+        "Spinning": 7,
+        "Aerobicos y pesas": 4,
+        "Spinning y pesas": 4,
+        "Todo Incluido": 3
+      }
+    },
+    {
+      "fecha": "2026-12-07",
+      "datos": {
+        "Pesas": 20,
+        "Aerobicos": 9,
+        "Spinning": 3,
+        "Aerobicos y pesas": 7,
+        "Spinning y pesas": 4,
+        "Todo Incluido": 1
+      }
+    },
+    {
+      "fecha": "2026-12-14",
+      "datos": {
+        "Pesas": 21,
+        "Aerobicos": 11,
+        "Spinning": 13,
+        "Aerobicos y pesas": 7,
+        "Spinning y pesas": 3,
+        "Todo Incluido": 3
+      }
+    },
+    {
+      "fecha": "2026-12-21",
+      "datos": {
+        "Pesas": 8,
+        "Aerobicos": 1,
+        "Spinning": 3,
+        "Aerobicos y pesas": 0,
+        "Spinning y pesas": 0,
+        "Todo Incluido": 2
+      }
+    },
+    {
+      "fecha": "2026-12-28",
+      "datos": {
+        "Pesas": 4,
+        "Aerobicos": 1,
+        "Spinning": 2,
+        "Aerobicos y pesas": 1,
+        "Spinning y pesas": 2,
+        "Todo Incluido": 0
+      }
+    }
+  ]
+}
