@@ -108,6 +108,7 @@ tr.total td{font-weight:800;border-top:2px solid #cbd5e1;background:#f8fafc}
 .tv-controls button,.tv-option button{border:1px solid #d9d3c6;background:#fff;color:#1d2733;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:700;cursor:pointer;line-height:1.2}
 .tv-controls button.active,.tv-option button.active{background:#1d2733;color:#fff;border-color:#1d2733}
 .tv-chart{position:relative;width:100%;height:33vh;min-height:230px;touch-action:pan-y}
+.tv-month-line{position:absolute;top:0;bottom:22px;width:1px;background:rgba(29,39,51,.16);pointer-events:none;z-index:2}
 .tv-tip{position:absolute;display:none;pointer-events:none;z-index:10;background:rgba(29,39,51,.94);color:#fff;border-radius:9px;padding:7px 9px;font-size:11.5px;line-height:1.4;box-shadow:0 5px 14px rgba(0,0,0,.25);max-width:240px;white-space:nowrap}
 .tv-total{margin-bottom:18px}
 .tv-option{display:flex;align-items:center;gap:8px;margin:0 0 10px;font-size:13px;color:#667080;font-weight:700;flex-wrap:wrap}
@@ -163,19 +164,50 @@ tr.total td{font-weight:800;border-top:2px solid #cbd5e1;background:#f8fafc}
     if(window.ResizeObserver){ new ResizeObserver(fit).observe(el); }
     window.addEventListener('resize', fit);
   }
+  function addMonthLines(chart, el){
+    var bounds = [];
+    for(var i = 1; i < WEEKS.length; i++){
+      var m1 = new Date(WEEKS[i-1] * 1000).getMonth();
+      var m2 = new Date(WEEKS[i] * 1000).getMonth();
+      if(m1 !== m2) bounds.push([WEEKS[i-1], WEEKS[i]]);
+    }
+    var divs = bounds.map(function(){
+      var d = document.createElement('div'); d.className = 'tv-month-line'; el.appendChild(d); return d;
+    });
+    function place(){
+      for(var j = 0; j < bounds.length; j++){
+        var a = chart.timeScale().timeToCoordinate(bounds[j][0]);
+        var b = chart.timeScale().timeToCoordinate(bounds[j][1]);
+        var node = divs[j];
+        if(a === null || b === null || a === undefined || b === undefined){ node.style.display = 'none'; continue; }
+        var x = (a + b) / 2;
+        if(x < 0 || x > el.clientWidth){ node.style.display = 'none'; continue; }
+        node.style.display = 'block';
+        node.style.left = Math.round(x) + 'px';
+      }
+    }
+    chart.timeScale().subscribeVisibleTimeRangeChange(place);
+    chart.timeScale().subscribeVisibleLogicalRangeChange(place);
+    if(window.ResizeObserver){ new ResizeObserver(place).observe(el); }
+    window.addEventListener('resize', place);
+    setTimeout(place, 0);
+    return place;
+  }
   function makeChart(id, readoutId, weekly, details, color, key, name){
     var el=document.getElementById(id); if(!el) return;
     var readout=document.getElementById(readoutId);
     var chart=LightweightCharts.createChart(el, base(el));
     var tip=document.createElement('div'); tip.className='tv-tip'; el.appendChild(tip);
+    var placeLines=addMonthLines(chart, el);
     var line=chart.addLineSeries({color:color, lineWidth:3, priceLineVisible:false, lastValueVisible:true, crosshairMarkerVisible:true, crosshairMarkerRadius:4, crosshairMarkerBorderColor:'#fff', crosshairMarkerBorderWidth:2});
     function applyScale(){
       chart.applyOptions({localization:{locale:'es-SV', priceFormatter:function(p){ return Math.round(inv(p)).toString(); }}});
       line.setData(weekly.map(function(v,j){ return {time:WEEKS[j], value:fwd(v)}; }));
     }
-    CHARTS.push({chart:chart, line:line, weekly:weekly, readout:readout, name:name, applyScale:applyScale});
+    CHARTS.push({chart:chart, line:line, weekly:weekly, readout:readout, name:name, applyScale:applyScale, placeLines:placeLines});
     applyScale();
     chart.timeScale().fitContent();
+    placeLines();
     attachResize(chart, el);
     bindControls(chart, weekly.length, key);
     chart.subscribeCrosshairMove(function(param){
@@ -201,7 +233,7 @@ tr.total td{font-weight:800;border-top:2px solid #cbd5e1;background:#f8fafc}
       SCALE = btn.getAttribute('data-scale');
       document.querySelectorAll('.tv-option button').forEach(function(b){ b.classList.remove('active'); });
       btn.classList.add('active');
-      CHARTS.forEach(function(c){ c.applyScale(); c.chart.timeScale().fitContent(); if(c.readout) c.readout.textContent='Tocá o pasá el dedo'; });
+      CHARTS.forEach(function(c){ c.applyScale(); c.chart.timeScale().fitContent(); if(c.placeLines) c.placeLines(); if(c.readout) c.readout.textContent='Tocá o pasá el dedo'; });
     });
   });
 })();
