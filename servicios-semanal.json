@@ -19,6 +19,38 @@
         "Aerobicos y pesas": 8,
         "Spinning y pesas": 5,
         "Todo Incluido": 2
+      },
+      "detalle": {
+        "Pesas": {
+          "nuevas": 3,
+          "renov": 16,
+          "monto": 327.6
+        },
+        "Aerobicos": {
+          "nuevas": 2,
+          "renov": 7,
+          "monto": 115.0
+        },
+        "Spinning": {
+          "nuevas": 1,
+          "renov": 8,
+          "monto": 180.0
+        },
+        "Aerobicos y pesas": {
+          "nuevas": 2,
+          "renov": 6,
+          "monto": 180.0
+        },
+        "Spinning y pesas": {
+          "nuevas": 0,
+          "renov": 5,
+          "monto": 120.0
+        },
+        "Todo Incluido": {
+          "nuevas": 0,
+          "renov": 2,
+          "monto": 60.0
+        }
       }
     },
     {
@@ -30,6 +62,38 @@
         "Aerobicos y pesas": 7,
         "Spinning y pesas": 6,
         "Todo Incluido": 4
+      },
+      "detalle": {
+        "Pesas": {
+          "nuevas": 11,
+          "renov": 27,
+          "monto": 585.1
+        },
+        "Aerobicos": {
+          "nuevas": 2,
+          "renov": 5,
+          "monto": 100.0
+        },
+        "Spinning": {
+          "nuevas": 0,
+          "renov": 4,
+          "monto": 90.0
+        },
+        "Aerobicos y pesas": {
+          "nuevas": 1,
+          "renov": 6,
+          "monto": 145.0
+        },
+        "Spinning y pesas": {
+          "nuevas": 1,
+          "renov": 5,
+          "monto": 145.0
+        },
+        "Todo Incluido": {
+          "nuevas": 4,
+          "renov": 0,
+          "monto": 110.0
+        }
       }
     },
     {
@@ -41,6 +105,38 @@
         "Aerobicos y pesas": 7,
         "Spinning y pesas": 9,
         "Todo Incluido": 1
+      },
+      "detalle": {
+        "Pesas": {
+          "nuevas": 1,
+          "renov": 16,
+          "monto": 235.2
+        },
+        "Aerobicos": {
+          "nuevas": 1,
+          "renov": 9,
+          "monto": 135.0
+        },
+        "Spinning": {
+          "nuevas": 3,
+          "renov": 5,
+          "monto": 140.0
+        },
+        "Aerobicos y pesas": {
+          "nuevas": 0,
+          "renov": 7,
+          "monto": 135.0
+        },
+        "Spinning y pesas": {
+          "nuevas": 2,
+          "renov": 7,
+          "monto": 227.5
+        },
+        "Todo Incluido": {
+          "nuevas": 1,
+          "renov": 0,
+          "monto": 30.0
+        }
       }
     },
     {
@@ -52,6 +148,38 @@
         "Aerobicos y pesas": 14,
         "Spinning y pesas": 6,
         "Todo Incluido": 1
+      },
+      "detalle": {
+        "Pesas": {
+          "nuevas": 7,
+          "renov": 24,
+          "monto": 467.6
+        },
+        "Aerobicos": {
+          "nuevas": 1,
+          "renov": 12,
+          "monto": 165.0
+        },
+        "Spinning": {
+          "nuevas": 1,
+          "renov": 5,
+          "monto": 90.0
+        },
+        "Aerobicos y pesas": {
+          "nuevas": 3,
+          "renov": 11,
+          "monto": 255.0
+        },
+        "Spinning y pesas": {
+          "nuevas": 2,
+          "renov": 4,
+          "monto": 145.0
+        },
+        "Todo Incluido": {
+          "nuevas": 1,
+          "renov": 0,
+          "monto": 25.0
+        }
       }
     },
     {
@@ -63,6 +191,38 @@
         "Aerobicos y pesas": 3,
         "Spinning y pesas": 5,
         "Todo Incluido": 3
+      },
+      "detalle": {
+        "Pesas": {
+          "nuevas": 9,
+          "renov": 15,
+          "monto": 358.9
+        },
+        "Aerobicos": {
+          "nuevas": 1,
+          "renov": 10,
+          "monto": 145.0
+        },
+        "Spinning": {
+          "nuevas": 1,
+          "renov": 7,
+          "monto": 90.0
+        },
+        "Aerobicos y pesas": {
+          "nuevas": 1,
+          "renov": 2,
+          "monto": 55.0
+        },
+        "Spinning y pesas": {
+          "nuevas": 1,
+          "renov": 4,
+          "monto": 120.0
+        },
+        "Todo Incluido": {
+          "nuevas": 0,
+          "renov": 3,
+          "monto": 90.0
+        }
       }
     },
     {
@@ -74,6 +234,38 @@
         "Aerobicos y pesas": 9,
         "Spinning y pesas": 2,
         "Todo Incluido": 4
+      },
+      "detalle": {
+        "Pesas": {
+          "nuevas": 4,
+          "renov": 23,
+          "monto": 382.8
+        },
+        "Aerobicos": {
+          "nuevas": 4,
+          "renov": 6,
+          "monto": 155.0
+        },
+        "Spinning": {
+          "nuevas": 2,
+          "renov": 4,
+          "monto": 90.0
+        },
+        "Aerobicos y pesas": {
+          "nuevas": 1,
+          "renov": 8,
+          "monto": 175.0
+        },
+        "Spinning y pesas": {
+          "nuevas": 0,
+          "renov": 2,
+          "monto": 45.0
+        },
+        "Todo Incluido": {
+          "nuevas": 0,
+          "renov": 4,
+          "monto": 100.0
+        }
       }
     },
     {
@@ -85,6 +277,38 @@
         "Aerobicos y pesas": 5,
         "Spinning y pesas": 5,
         "Todo Incluido": 6
+      },
+      "detalle": {
+        "Pesas": {
+          "nuevas": 1,
+          "renov": 16,
+          "monto": 248.9
+        },
+        "Aerobicos": {
+          "nuevas": 7,
+          "renov": 3,
+          "monto": 105.0
+        },
+        "Spinning": {
+          "nuevas": 21,
+          "renov": 1,
+          "monto": 185.0
+        },
+        "Aerobicos y pesas": {
+          "nuevas": 3,
+          "renov": 2,
+          "monto": 75.0
+        },
+        "Spinning y pesas": {
+          "nuevas": 1,
+          "renov": 4,
+          "monto": 112.5
+        },
+        "Todo Incluido": {
+          "nuevas": 2,
+          "renov": 4,
+          "monto": 160.0
+        }
       }
     },
     {
@@ -96,6 +320,38 @@
         "Aerobicos y pesas": 13,
         "Spinning y pesas": 6,
         "Todo Incluido": 1
+      },
+      "detalle": {
+        "Pesas": {
+          "nuevas": 6,
+          "renov": 15,
+          "monto": 316.3
+        },
+        "Aerobicos": {
+          "nuevas": 5,
+          "renov": 7,
+          "monto": 160.0
+        },
+        "Spinning": {
+          "nuevas": 4,
+          "renov": 3,
+          "monto": 95.0
+        },
+        "Aerobicos y pesas": {
+          "nuevas": 6,
+          "renov": 7,
+          "monto": 255.0
+        },
+        "Spinning y pesas": {
+          "nuevas": 2,
+          "renov": 4,
+          "monto": 145.0
+        },
+        "Todo Incluido": {
+          "nuevas": 1,
+          "renov": 0,
+          "monto": 25.0
+        }
       }
     },
     {
@@ -107,6 +363,38 @@
         "Aerobicos y pesas": 7,
         "Spinning y pesas": 3,
         "Todo Incluido": 0
+      },
+      "detalle": {
+        "Pesas": {
+          "nuevas": 13,
+          "renov": 14,
+          "monto": 400.2
+        },
+        "Aerobicos": {
+          "nuevas": 1,
+          "renov": 11,
+          "monto": 137.5
+        },
+        "Spinning": {
+          "nuevas": 4,
+          "renov": 6,
+          "monto": 150.0
+        },
+        "Aerobicos y pesas": {
+          "nuevas": 3,
+          "renov": 4,
+          "monto": 135.0
+        },
+        "Spinning y pesas": {
+          "nuevas": 1,
+          "renov": 2,
+          "monto": 65.0
+        },
+        "Todo Incluido": {
+          "nuevas": 0,
+          "renov": 0,
+          "monto": 0.0
+        }
       }
     },
     {
@@ -118,6 +406,38 @@
         "Aerobicos y pesas": 8,
         "Spinning y pesas": 4,
         "Todo Incluido": 4
+      },
+      "detalle": {
+        "Pesas": {
+          "nuevas": 8,
+          "renov": 14,
+          "monto": 336.3
+        },
+        "Aerobicos": {
+          "nuevas": 8,
+          "renov": 4,
+          "monto": 170.0
+        },
+        "Spinning": {
+          "nuevas": 4,
+          "renov": 3,
+          "monto": 120.0
+        },
+        "Aerobicos y pesas": {
+          "nuevas": 1,
+          "renov": 7,
+          "monto": 165.0
+        },
+        "Spinning y pesas": {
+          "nuevas": 0,
+          "renov": 4,
+          "monto": 95.0
+        },
+        "Todo Incluido": {
+          "nuevas": 2,
+          "renov": 2,
+          "monto": 100.0
+        }
       }
     },
     {
@@ -129,6 +449,38 @@
         "Aerobicos y pesas": 8,
         "Spinning y pesas": 3,
         "Todo Incluido": 5
+      },
+      "detalle": {
+        "Pesas": {
+          "nuevas": 13,
+          "renov": 17,
+          "monto": 433.9
+        },
+        "Aerobicos": {
+          "nuevas": 4,
+          "renov": 7,
+          "monto": 157.5
+        },
+        "Spinning": {
+          "nuevas": 3,
+          "renov": 6,
+          "monto": 140.0
+        },
+        "Aerobicos y pesas": {
+          "nuevas": 3,
+          "renov": 5,
+          "monto": 157.5
+        },
+        "Spinning y pesas": {
+          "nuevas": 1,
+          "renov": 2,
+          "monto": 70.0
+        },
+        "Todo Incluido": {
+          "nuevas": 0,
+          "renov": 5,
+          "monto": 135.0
+        }
       }
     },
     {
@@ -140,6 +492,38 @@
         "Aerobicos y pesas": 7,
         "Spinning y pesas": 8,
         "Todo Incluido": 4
+      },
+      "detalle": {
+        "Pesas": {
+          "nuevas": 4,
+          "renov": 17,
+          "monto": 296.5
+        },
+        "Aerobicos": {
+          "nuevas": 9,
+          "renov": 8,
+          "monto": 245.0
+        },
+        "Spinning": {
+          "nuevas": 6,
+          "renov": 4,
+          "monto": 180.0
+        },
+        "Aerobicos y pesas": {
+          "nuevas": 2,
+          "renov": 5,
+          "monto": 110.0
+        },
+        "Spinning y pesas": {
+          "nuevas": 0,
+          "renov": 8,
+          "monto": 202.5
+        },
+        "Todo Incluido": {
+          "nuevas": 2,
+          "renov": 2,
+          "monto": 105.0
+        }
       }
     },
     {
@@ -151,6 +535,38 @@
         "Aerobicos y pesas": 11,
         "Spinning y pesas": 4,
         "Todo Incluido": 1
+      },
+      "detalle": {
+        "Pesas": {
+          "nuevas": 7,
+          "renov": 15,
+          "monto": 330.0
+        },
+        "Aerobicos": {
+          "nuevas": 1,
+          "renov": 9,
+          "monto": 135.0
+        },
+        "Spinning": {
+          "nuevas": 2,
+          "renov": 7,
+          "monto": 115.0
+        },
+        "Aerobicos y pesas": {
+          "nuevas": 2,
+          "renov": 9,
+          "monto": 207.5
+        },
+        "Spinning y pesas": {
+          "nuevas": 0,
+          "renov": 4,
+          "monto": 95.0
+        },
+        "Todo Incluido": {
+          "nuevas": 0,
+          "renov": 1,
+          "monto": 30.0
+        }
       }
     },
     {
@@ -162,6 +578,38 @@
         "Aerobicos y pesas": 4,
         "Spinning y pesas": 3,
         "Todo Incluido": 1
+      },
+      "detalle": {
+        "Pesas": {
+          "nuevas": 9,
+          "renov": 17,
+          "monto": 378.9
+        },
+        "Aerobicos": {
+          "nuevas": 1,
+          "renov": 4,
+          "monto": 75.0
+        },
+        "Spinning": {
+          "nuevas": 5,
+          "renov": 9,
+          "monto": 240.0
+        },
+        "Aerobicos y pesas": {
+          "nuevas": 1,
+          "renov": 3,
+          "monto": 72.5
+        },
+        "Spinning y pesas": {
+          "nuevas": 0,
+          "renov": 3,
+          "monto": 75.0
+        },
+        "Todo Incluido": {
+          "nuevas": 0,
+          "renov": 1,
+          "monto": 30.0
+        }
       }
     },
     {
@@ -173,6 +621,38 @@
         "Aerobicos y pesas": 5,
         "Spinning y pesas": 4,
         "Todo Incluido": 2
+      },
+      "detalle": {
+        "Pesas": {
+          "nuevas": 10,
+          "renov": 30,
+          "monto": 600.2
+        },
+        "Aerobicos": {
+          "nuevas": 2,
+          "renov": 11,
+          "monto": 175.0
+        },
+        "Spinning": {
+          "nuevas": 2,
+          "renov": 5,
+          "monto": 90.0
+        },
+        "Aerobicos y pesas": {
+          "nuevas": 0,
+          "renov": 5,
+          "monto": 100.0
+        },
+        "Spinning y pesas": {
+          "nuevas": 2,
+          "renov": 2,
+          "monto": 90.0
+        },
+        "Todo Incluido": {
+          "nuevas": 0,
+          "renov": 2,
+          "monto": 60.0
+        }
       }
     },
     {
@@ -184,6 +664,38 @@
         "Aerobicos y pesas": 5,
         "Spinning y pesas": 3,
         "Todo Incluido": 6
+      },
+      "detalle": {
+        "Pesas": {
+          "nuevas": 10,
+          "renov": 22,
+          "monto": 470.2
+        },
+        "Aerobicos": {
+          "nuevas": 3,
+          "renov": 14,
+          "monto": 240.0
+        },
+        "Spinning": {
+          "nuevas": 5,
+          "renov": 8,
+          "monto": 230.0
+        },
+        "Aerobicos y pesas": {
+          "nuevas": 0,
+          "renov": 5,
+          "monto": 90.0
+        },
+        "Spinning y pesas": {
+          "nuevas": 0,
+          "renov": 3,
+          "monto": 75.0
+        },
+        "Todo Incluido": {
+          "nuevas": 2,
+          "renov": 4,
+          "monto": 155.0
+        }
       }
     },
     {
@@ -195,6 +707,38 @@
         "Aerobicos y pesas": 9,
         "Spinning y pesas": 4,
         "Todo Incluido": 4
+      },
+      "detalle": {
+        "Pesas": {
+          "nuevas": 3,
+          "renov": 12,
+          "monto": 226.3
+        },
+        "Aerobicos": {
+          "nuevas": 0,
+          "renov": 12,
+          "monto": 165.0
+        },
+        "Spinning": {
+          "nuevas": 3,
+          "renov": 4,
+          "monto": 75.0
+        },
+        "Aerobicos y pesas": {
+          "nuevas": 0,
+          "renov": 9,
+          "monto": 165.0
+        },
+        "Spinning y pesas": {
+          "nuevas": 0,
+          "renov": 4,
+          "monto": 95.0
+        },
+        "Todo Incluido": {
+          "nuevas": 0,
+          "renov": 4,
+          "monto": 105.0
+        }
       }
     },
     {
@@ -206,6 +750,38 @@
         "Aerobicos y pesas": 2,
         "Spinning y pesas": 3,
         "Todo Incluido": 3
+      },
+      "detalle": {
+        "Pesas": {
+          "nuevas": 6,
+          "renov": 21,
+          "monto": 392.6
+        },
+        "Aerobicos": {
+          "nuevas": 0,
+          "renov": 3,
+          "monto": 40.0
+        },
+        "Spinning": {
+          "nuevas": 0,
+          "renov": 11,
+          "monto": 160.0
+        },
+        "Aerobicos y pesas": {
+          "nuevas": 0,
+          "renov": 2,
+          "monto": 40.0
+        },
+        "Spinning y pesas": {
+          "nuevas": 1,
+          "renov": 2,
+          "monto": 75.0
+        },
+        "Todo Incluido": {
+          "nuevas": 1,
+          "renov": 2,
+          "monto": 80.0
+        }
       }
     },
     {
@@ -217,6 +793,38 @@
         "Aerobicos y pesas": 2,
         "Spinning y pesas": 5,
         "Todo Incluido": 2
+      },
+      "detalle": {
+        "Pesas": {
+          "nuevas": 2,
+          "renov": 17,
+          "monto": 270.1
+        },
+        "Aerobicos": {
+          "nuevas": 0,
+          "renov": 10,
+          "monto": 140.0
+        },
+        "Spinning": {
+          "nuevas": 2,
+          "renov": 4,
+          "monto": 90.0
+        },
+        "Aerobicos y pesas": {
+          "nuevas": 0,
+          "renov": 2,
+          "monto": 40.0
+        },
+        "Spinning y pesas": {
+          "nuevas": 0,
+          "renov": 5,
+          "monto": 120.0
+        },
+        "Todo Incluido": {
+          "nuevas": 0,
+          "renov": 2,
+          "monto": 55.0
+        }
       }
     },
     {
@@ -228,6 +836,38 @@
         "Aerobicos y pesas": 8,
         "Spinning y pesas": 4,
         "Todo Incluido": 5
+      },
+      "detalle": {
+        "Pesas": {
+          "nuevas": 13,
+          "renov": 20,
+          "monto": 474.1
+        },
+        "Aerobicos": {
+          "nuevas": 0,
+          "renov": 12,
+          "monto": 165.0
+        },
+        "Spinning": {
+          "nuevas": 5,
+          "renov": 3,
+          "monto": 110.0
+        },
+        "Aerobicos y pesas": {
+          "nuevas": 0,
+          "renov": 8,
+          "monto": 150.0
+        },
+        "Spinning y pesas": {
+          "nuevas": 0,
+          "renov": 4,
+          "monto": 100.0
+        },
+        "Todo Incluido": {
+          "nuevas": 3,
+          "renov": 2,
+          "monto": 135.0
+        }
       }
     },
     {
@@ -239,6 +879,38 @@
         "Aerobicos y pesas": 6,
         "Spinning y pesas": 2,
         "Todo Incluido": 11
+      },
+      "detalle": {
+        "Pesas": {
+          "nuevas": 7,
+          "renov": 14,
+          "monto": 305.1
+        },
+        "Aerobicos": {
+          "nuevas": 4,
+          "renov": 6,
+          "monto": 145.0
+        },
+        "Spinning": {
+          "nuevas": 2,
+          "renov": 7,
+          "monto": 137.5
+        },
+        "Aerobicos y pesas": {
+          "nuevas": 2,
+          "renov": 4,
+          "monto": 95.0
+        },
+        "Spinning y pesas": {
+          "nuevas": 0,
+          "renov": 2,
+          "monto": 50.0
+        },
+        "Todo Incluido": {
+          "nuevas": 7,
+          "renov": 4,
+          "monto": 180.0
+        }
       }
     },
     {
@@ -250,6 +922,38 @@
         "Aerobicos y pesas": 8,
         "Spinning y pesas": 3,
         "Todo Incluido": 6
+      },
+      "detalle": {
+        "Pesas": {
+          "nuevas": 8,
+          "renov": 15,
+          "monto": 350.1
+        },
+        "Aerobicos": {
+          "nuevas": 0,
+          "renov": 7,
+          "monto": 85.0
+        },
+        "Spinning": {
+          "nuevas": 2,
+          "renov": 8,
+          "monto": 140.0
+        },
+        "Aerobicos y pesas": {
+          "nuevas": 1,
+          "renov": 7,
+          "monto": 155.0
+        },
+        "Spinning y pesas": {
+          "nuevas": 0,
+          "renov": 3,
+          "monto": 70.0
+        },
+        "Todo Incluido": {
+          "nuevas": 2,
+          "renov": 4,
+          "monto": 135.0
+        }
       }
     },
     {
@@ -261,6 +965,38 @@
         "Aerobicos y pesas": 0,
         "Spinning y pesas": 5,
         "Todo Incluido": 3
+      },
+      "detalle": {
+        "Pesas": {
+          "nuevas": 2,
+          "renov": 13,
+          "monto": 217.6
+        },
+        "Aerobicos": {
+          "nuevas": 0,
+          "renov": 1,
+          "monto": 15.0
+        },
+        "Spinning": {
+          "nuevas": 1,
+          "renov": 3,
+          "monto": 60.0
+        },
+        "Aerobicos y pesas": {
+          "nuevas": 0,
+          "renov": 0,
+          "monto": 0.0
+        },
+        "Spinning y pesas": {
+          "nuevas": 0,
+          "renov": 5,
+          "monto": 125.0
+        },
+        "Todo Incluido": {
+          "nuevas": 2,
+          "renov": 1,
+          "monto": 85.0
+        }
       }
     },
     {
@@ -272,6 +1008,38 @@
         "Aerobicos y pesas": 4,
         "Spinning y pesas": 4,
         "Todo Incluido": 3
+      },
+      "detalle": {
+        "Pesas": {
+          "nuevas": 10,
+          "renov": 25,
+          "monto": 501.5
+        },
+        "Aerobicos": {
+          "nuevas": 0,
+          "renov": 3,
+          "monto": 45.0
+        },
+        "Spinning": {
+          "nuevas": 1,
+          "renov": 6,
+          "monto": 110.0
+        },
+        "Aerobicos y pesas": {
+          "nuevas": 0,
+          "renov": 4,
+          "monto": 80.0
+        },
+        "Spinning y pesas": {
+          "nuevas": 0,
+          "renov": 4,
+          "monto": 95.0
+        },
+        "Todo Incluido": {
+          "nuevas": 0,
+          "renov": 3,
+          "monto": 85.0
+        }
       }
     },
     {
@@ -283,6 +1051,38 @@
         "Aerobicos y pesas": 7,
         "Spinning y pesas": 4,
         "Todo Incluido": 1
+      },
+      "detalle": {
+        "Pesas": {
+          "nuevas": 8,
+          "renov": 12,
+          "monto": 281.5
+        },
+        "Aerobicos": {
+          "nuevas": 1,
+          "renov": 8,
+          "monto": 125.0
+        },
+        "Spinning": {
+          "nuevas": 3,
+          "renov": 0,
+          "monto": 50.0
+        },
+        "Aerobicos y pesas": {
+          "nuevas": 3,
+          "renov": 4,
+          "monto": 130.0
+        },
+        "Spinning y pesas": {
+          "nuevas": 2,
+          "renov": 2,
+          "monto": 95.0
+        },
+        "Todo Incluido": {
+          "nuevas": 0,
+          "renov": 1,
+          "monto": 25.0
+        }
       }
     },
     {
@@ -294,6 +1094,38 @@
         "Aerobicos y pesas": 7,
         "Spinning y pesas": 3,
         "Todo Incluido": 3
+      },
+      "detalle": {
+        "Pesas": {
+          "nuevas": 13,
+          "renov": 8,
+          "monto": 270.0
+        },
+        "Aerobicos": {
+          "nuevas": 5,
+          "renov": 6,
+          "monto": 130.0
+        },
+        "Spinning": {
+          "nuevas": 6,
+          "renov": 7,
+          "monto": 105.0
+        },
+        "Aerobicos y pesas": {
+          "nuevas": 2,
+          "renov": 5,
+          "monto": 135.0
+        },
+        "Spinning y pesas": {
+          "nuevas": 0,
+          "renov": 3,
+          "monto": 70.0
+        },
+        "Todo Incluido": {
+          "nuevas": 0,
+          "renov": 3,
+          "monto": 85.0
+        }
       }
     },
     {
@@ -305,6 +1137,38 @@
         "Aerobicos y pesas": 0,
         "Spinning y pesas": 0,
         "Todo Incluido": 2
+      },
+      "detalle": {
+        "Pesas": {
+          "nuevas": 2,
+          "renov": 6,
+          "monto": 122.6
+        },
+        "Aerobicos": {
+          "nuevas": 0,
+          "renov": 1,
+          "monto": 15.0
+        },
+        "Spinning": {
+          "nuevas": 0,
+          "renov": 3,
+          "monto": 40.0
+        },
+        "Aerobicos y pesas": {
+          "nuevas": 0,
+          "renov": 0,
+          "monto": 0.0
+        },
+        "Spinning y pesas": {
+          "nuevas": 0,
+          "renov": 0,
+          "monto": 0.0
+        },
+        "Todo Incluido": {
+          "nuevas": 0,
+          "renov": 2,
+          "monto": 50.0
+        }
       }
     },
     {
@@ -316,6 +1180,38 @@
         "Aerobicos y pesas": 1,
         "Spinning y pesas": 2,
         "Todo Incluido": 0
+      },
+      "detalle": {
+        "Pesas": {
+          "nuevas": 2,
+          "renov": 2,
+          "monto": 42.6
+        },
+        "Aerobicos": {
+          "nuevas": 0,
+          "renov": 1,
+          "monto": 15.0
+        },
+        "Spinning": {
+          "nuevas": 2,
+          "renov": 0,
+          "monto": 20.0
+        },
+        "Aerobicos y pesas": {
+          "nuevas": 0,
+          "renov": 1,
+          "monto": 20.0
+        },
+        "Spinning y pesas": {
+          "nuevas": 0,
+          "renov": 2,
+          "monto": 50.0
+        },
+        "Todo Incluido": {
+          "nuevas": 0,
+          "renov": 0,
+          "monto": 0.0
+        }
       }
     }
   ]
